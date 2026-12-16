@@ -71,13 +71,25 @@ class LichChup:
             self._lich_su.pop()
             return ma_don
         else:
-            ma_don, vi_tri= thao_tac[1], thao_tac[2]
-            self.ds_chup.insert(vi_tri, ma_don)
-        return ma_don
+            ma_don, vi_tri= thao_tac[1], thao_tac[2];
+            self.ds_chup.insert(vi_tri, ma_don);
+        return ma_don;
     
 
     def lam_lai(self):
         """Mục 4.4. Làm lại thao tác ở đỉnh _lam_lai trực tiếp trên ds_chup (không gọi dat_chup, huy_chup),
         đẩy chính bộ đó vào _lich_su một lần, trả về mã đơn chụp. _lam_lai rỗng thì trả None."""
         # HOAN_THIEN
+        if self._lam_lai.is_empty():
+            return None
+        thao_tac = self._lam_lai.pop()
+        action = thao_tac[0]
+        ma_don = thao_tac[1]
+        if action=="dat":
+            self.ds_chup.append(ma_don)
+        else: 
+            vi_tri = thao_tac[2]
+            self.ds_chup.pop(vi_tri)
+        self._lich_su.push(thao_tac)
+        return ma_don
         pass

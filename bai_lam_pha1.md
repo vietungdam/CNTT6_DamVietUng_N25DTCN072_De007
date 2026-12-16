@@ -1,10 +1,10 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 07
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
+- **Họ tên:*Đàm Viết Ưng*
+- **Lớp:*CNtt6*
+- **Link repository:*https://github.com/vietungdam/CNTT6_DamVietUng_N25DTCN072_De007*
+- **Hệ điều hành (Windows/macOS):*window*
 - **Phiên bản Python (gõ `python --version`):**
 
 ## 4.1. Phân tích độ phức tạp
