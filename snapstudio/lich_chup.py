@@ -63,10 +63,17 @@ class LichChup:
         Mục 4.4: đẩy bộ thao tác vừa bỏ vào _lam_lai."""
         # HOAN_THIEN
         if self._lich_su.is_empty:
-            return None
-        while not self._lam_lai.is_empty():
-            self._lam_lai.pop
-        return True;
+            return None;
+        thao_tac=self._lich_su.pop
+        self._lam_lai.push(thao_tac)
+        if thao_tac[0] == "dat":
+            ma_don = thao_tac[1]
+            self._lich_su.pop()
+            return ma_don
+        else:
+            ma_don, vi_tri= thao_tac[1], thao_tac[2]
+            self.ds_chup.insert(vi_tri, ma_don)
+        return ma_don
     
 
     def lam_lai(self):
